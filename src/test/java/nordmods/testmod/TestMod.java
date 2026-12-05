@@ -16,8 +16,8 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
@@ -74,7 +74,7 @@ public class TestMod implements ModInitializer {
                     .mapColor(MapColor.TERRACOTTA_LIGHT_GRAY)
                     .instrument(NoteBlockInstrument.BASEDRUM)
                     .strength(1.5F, 3.0F)
-                    .sound(SoundType.MUD_BRICKS)
+                    .sound(BlockSoundSets.MUD_BRICKS)
                     .noCollision()
     );
     public static final Item DONUT = Registry.register(
